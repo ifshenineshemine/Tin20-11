@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hoạt Động</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<!-- Khung phóng to ảnh -->
+<div id="imageModal" onclick="closeImage()">
+    <img id="modalImg">
+</div>
+
+<div id="imageModal" onclick="closeImage()">
+    <img id="modalImg">
+</div>
+
+<script>
+function openImage(img) {
+    document.getElementById("imageModal").style.display = "flex";
+    document.getElementById("modalImg").src = img.src;
+}
+
+function closeImage() {
+    document.getElementById("imageModal").style.display = "none";
+}
+</script>
+<body>
+
+<header>
+    <h1>Hoạt Động</h1>
+</header>
+
+<nav>
+    <a href="index.html">Trang Chủ</a>
+    <a href="gioithieu.html">Giới thiệu</a>
+    <a href="hoatdong.html">Hoạt Động</a>
+    <a href="hinhanh.html">Hình Ảnh</a>
+    <a href="dovui.html">Đố Vui</a>
+</nav>
+
+<main>
+    <h2>Lễ kỷ niệm trang trọng trong sự kiện 20/11</h2>
+<p>Lễ kỷ niệm chính là phần quan trọng nhất của sự kiện 20/11, thường diễn ra với các hoạt động chính như:</p>
+    <ul>
+        <li>Phát biểu khai mạc: Ban giám hiệu hoặc đại diện lãnh đạo đơn vị giáo dục sẽ phát biểu, chia sẻ về ý nghĩa của ngày Nhà giáo Việt Nam và những thành tựu của nhà trường, trung tâm trong suốt năm qua.</li>
+        <li>Tôn vinh giáo viên tiêu biểu: Công bố và trao tặng danh hiệu, giấy khen cho các thầy cô có thành tích xuất sắc trong quá trình giảng dạy và đóng góp tích cực cho đơn vị giáo dục. Đây là dịp để ghi nhận sự nỗ lực và cống hiến của các giáo viên, khuyến khích họ tiếp tục phát triển nghề nghiệp.</li>
+        <li>Tri ân thầy cô: Đại diện học sinh, phụ huynh lên sân khấu gửi lời cảm ơn, tặng hoa và quà đến thầy cô giáo, thể hiện lòng biết ơn chân thành đối với những người đã dìu dắt mình trên con đường học tập.</li>
+    </ul>
+
+<span style="font-size: 14pt; font-family: 'Times New Roman', serif;">
+<div style="text-align: center;">
+    <img src="re4.png"class="popup-img" onclick="openImage(this)" alt="Mô tả ảnh" style="display: block; margin: 0 auto;">
+    <p>Trường THPT Krông Bông sôi nổi với các hoạt động thi đua chào 43 năm ngày nhà giáo Việt Nam</p>
+</div>
+</span>
+</main>
+<main>
+    <h2>Hoạt động văn nghệ chào mừng sự kiện 20/11</h2>
+<p>Các tiết mục văn nghệ là một phần không thể thiếu trong sự kiện 20/11, giúp không khí chương trình trở nên vui tươi, sôi động và mang đến những khoảnh khắc đáng nhớ:</p>
+    <ul>
+        <li>Múa, hát, nhảy hiện đại: Những tiết mục biểu diễn ca múa do chính các học sinh, sinh viên hoặc cả giáo viên tham gia biểu diễn, với các bài hát ca ngợi thầy cô, mái trường, tình bạn và những kỷ niệm học trò.</li>
+        <li>Diễn kịch ngắn: Các vở kịch hài hước, cảm động xoay quanh chủ đề về thầy cô, lớp học, và những câu chuyện nhỏ về tình cảm giữa giáo viên và học sinh. Đây là hoạt động vừa giải trí, vừa giúp khán giả cảm nhận sâu sắc hơn về sự gắn kết trong môi trường giáo dục.</li>
+        <li>Biểu diễn nhạc cụ: Các tiết mục biểu diễn guitar, piano, sáo, violin… do các học sinh và giáo viên kết hợp thực hiện, tạo nên không khí nghệ thuật tinh tế cho buổi lễ.</li>
+    </ul>
+    <div class="row">
+<img src="re6.jpg" alt="Ảnh 1" class="popup-img" onclick="openImage(this)">
+<img src="re10.jpg" alt="Ảnh 2" class="popup-img" onclick="openImage(this)">
+</div>
+<div class="video-box">
+    <video width="600" controls>
+        <source src="TietMuc.mp4" type="video/mp4">
+    </video>
+
+    <p class="caption">Tiểu phẩm vợ chồng A Phủ của trường THPT Krông Bông</p>
+</div>
+</main>
+
+<main>
+    <h2>Cuộc thi và trò chơi giao lưu</h2>
+<p>Để sự kiện thêm phần sôi động và gắn kết, nhiều trường học, trung tâm giáo dục tổ chức các cuộc thi và trò chơi giao lưu, chẳng hạn như:</p>
+    <ul>
+        <li>Cuộc thi viết bài tri ân thầy cô: Học sinh có thể tham gia viết bài văn, thư tay hoặc làm thiệp để bày tỏ cảm xúc và lòng biết ơn với thầy cô. Những tác phẩm xuất sắc sẽ được trao giải và đọc lên trong buổi lễ.</li>
+        <li>Cuộc thi văn nghệ giữa các lớp: Các lớp thi đua biểu diễn văn nghệ theo các thể loại như hát, nhảy, kịch, mang đến sự phong phú cho chương trình.</li>
+        <li>Trò chơi team building: Một số trò chơi vui nhộn, hài hước, giúp tạo ra tiếng cười và kỷ niệm đẹp giữa thầy cô và học sinh. Ví dụ như “Hỏi nhanh đáp gọn”, “Đoán ý đồng đội”, “Thi vẽ chân dung thầy cô”.</li>
+    </ul>
+</main>
+
+<main>
+    <h2>Hoạt động tri ân và tặng quà</h2>
+<p>Lễ kỷ niệm chính là phần quan trọng nhất của sự kiện 20/11, thường diễn ra với các hoạt động chính như:</p>
+    <ul>
+        <li>Tặng hoa và quà: Đây là phần không thể thiếu trong sự kiện 20/11. Các món quà nhỏ nhưng ý nghĩa được chuẩn bị chu đáo để trao tặng đến thầy cô, như những bó hoa tươi thắm, kỷ niệm chương, sách, hoặc các sản phẩm thủ công do chính tay học sinh làm ra.</li>
+        <li>Tặng thiệp chúc mừng: Các thiệp chúc mừng do học sinh tự tay viết hoặc vẽ được gửi đến thầy cô với những lời chúc tốt đẹp, giúp thể hiện tình cảm một cách trực tiếp và sâu sắc nhất.</li>
+        <li>Triển lãm tranh, ảnh: Một số đơn vị còn tổ chức triển lãm trưng bày tranh, ảnh của các học sinh về chủ đề thầy cô, mái trường. Đây là cách thể hiện tình cảm qua những nét vẽ ngây ngô, chân thành của các em học sinh nhỏ tuổi.</li>
+    </ul>
+    <span style="font-size: 14pt; font-family: 'Times New Roman', serif;">
+<div style="text-align: center;">
+    <img src="BaoTuong.jpg" alt="Mô tả ảnh" style="display: block; margin: 0 auto;">
+    <p>BÁO TƯỜNG SỐ CHÀO MỪNG 43 NĂM NGÀY NHÀ GIÁO VIỆT NAM (20/11/1982 – 20/11/2025) Bài dự thi của lớp 12A2</p>
+</div>
+</span>
+</main>
+
+<footer>
+    Copyright ©2026 
+    <a href="https://www.facebook.com/thien.nhan.982802" target="_blank">
+        Nguyễn Thiện Nhân
+    </a> 
+    12A2
+</footer>
+
+</body>
+</html>
